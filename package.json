@@ -30,7 +30,7 @@
     "chart.js": "^2.8.0",
     "connected-react-router": "~6.5.0",
     "history": "~4.10.0",
-    "immutable": "4.0.0-rc.9",
+    "immutable": "4.3.8",
     "lattice": "0.66.2",
     "lattice-auth": "0.16.0",
     "lattice-sagas": "0.36.0",
